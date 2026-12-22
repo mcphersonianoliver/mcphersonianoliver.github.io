@@ -1,45 +1,31 @@
 ---
 title: "Teaching"
-subtitle: "Course instruction and assistantship at Johns Hopkins University and Tufts University."
-title-block-banner: true
+metadata-files: [_academic.yml]
+page: teaching
+teaching: true
+eyebrow: Johns Hopkins　 ·　 Tufts
 ---
 
-::: {.callout-note appearance="minimal"}
-Recipient of the **Whiting School of Engineering Teaching Assistant Award (2024)**, awarded to a single graduate student across the Whiting School of Engineering for excellence in instruction.
+```{=html}
+<div class="wrap courses">
+  <section id="instructor-of-record">
+    <h2>Instructor of Record</h2>
+    <div class="record">
+      <p>Summer 2024<br>Summer 2023</p>
+      <div>
+        <div class="heading"><h3>Master’s Program Probability Review</h3><span>Johns Hopkins University</span></div>
+        <p>I designed and taught a review of probability fundamentals for incoming master’s students.</p>
+      </div>
+    </div>
+  </section>
+  <section id="teaching-assistantships">
+    <h2>Teaching Assistantships</h2>
+```
+
+::: {.assistantships}
 :::
 
-## Instructor of Record
-<!-- 
-- **Geometric Toolbox for Data Science** (EN.500.111) <br> <span class="text-muted" style="font-size: 0.9em;">Johns Hopkins University | Fall 2024. Designed and taught a survey course in Geometric Methods for High Dimensional Statistics.</span> -->
-
-- **Master’s Program Probability Review** <br> <span class="text-muted" style="font-size: 0.9em;">Johns Hopkins University | Summer 2023, Summer 2024. Designed and led a review series on probability fundamentals for incoming Master’s students.</span>
-
-## Teaching Assistantships
-
-### Johns Hopkins University
-- **Probability Theory I** <br> <span class="text-muted" style="font-size: 0.9em;">Fall 2026 | For Yuliang Xu</span>
-
-- **Causal Inference** (EN.553.747) <br> <span class="text-muted" style="font-size: 0.9em;">Spring 2026 | For Professor Alden Green | Graduate-level course on the theory and methods of causal inference.</span>
-
-- **Probability Theory II** (EN.553.733) <br> <span class="text-muted" style="font-size: 0.9em;">Spring 2026 | For Professor Tim Kunisky | Second course of graduate-level course on measure-theoretic probability, focusing on stochstical processes building up to introductory stochastic analysis. </span>
-
-- **Mathematics of Data Science** (EN.553.747) <br> <span class="text-muted" style="font-size: 0.9em;">Fall 2025 | For Professor Mateo Díaz | Ph.D level course on high-dimensional statistics, optimization, and geometry.</span>
-
-- **Elements of Statistical Learning** (EN.553.634) <br> <span class="text-muted" style="font-size: 0.9em;">Fall 2024 | For Subas Acharya | Undergraduate/graduate level course on the theory behind statistical learning.</span>
-
-- **High-Dimensional Approximation, Probability, and Statistical Learning** (553.738) <br> <span class="text-muted" style="font-size: 0.9em;">Spring 2024 | For Professor Mauro Maggioni | Graduate-level course.</span>
-
-- **Bayesian Statistics** (553.632) <br> <span class="text-muted" style="font-size: 0.9em;">Fall 2023 | For Professor Sergey Kushnarev | Undergraduate/graduate level course.</span>
-
-- **Numerical Analysis** (553.681) <br> <span class="text-muted" style="font-size: 0.9em;">Spring 2023 | For Professor Mario Micheli | Undergraduate/graduate level course.</span>
-
-- **Dynamical Systems** (553.691) <br> <span class="text-muted" style="font-size: 0.9em;">Fall 2022 | For Professor Yannis Kevrekedis | Undergraduate/graduate level course on nonlinear dynamical systems.</span>
-
-### Tufts University
-
-- **Linear Algebra** (Math 70) <br> <span class="text-muted" style="font-size: 0.9em;">Summer 2022 | TA and Guest Lecturer for Curtis Heberle | Delivered five guest lectures.</span>
-
-- **Statistics** (Math 166) <br> <span class="text-muted" style="font-size: 0.9em;">Spring 2022 | For Professor Bruce Boghosian | Undergraduate introduction to mathematical statistics.</span>
-
-- **Numerical Linear Algebra** (Math 126) <br> <span class="text-muted" style="font-size: 0.9em;">Fall 2021 | For Professor Abiy Tassisa | Undergraduate introduction.</span>
-- **Introductory Statistics** (Math 21) <br> <span class="text-muted" style="font-size: 0.9em;">Summer 2021 | TA and Guest Lecturer for Linda Garant | Delivered four guest lectures.</span>
+```{=html}
+  </section>
+</div>
+```

@@ -1,0 +1,23 @@
+navbar: false
+sidebar: false
+page-footer: false
+page-navigation: false
+page-layout: custom
+title-block-style: none
+toc: false
+search: true
+anchor-sections: false
+format:
+  html:
+    theme: none
+    template: _academic.html
+    minimal: true
+    css: academic.css
+    link-external-newwindow: false
+    email-obfuscation: none
+resources:
+  - files/design/
+  - files/McPhersonCV-Aug12.pdf
+  - files/images/empirical-barycenter-poster.webp
+filters:
+  - _academic.lua

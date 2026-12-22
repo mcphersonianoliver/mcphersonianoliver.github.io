@@ -1,52 +1,50 @@
 ---
 title: "Presentations"
 description-meta: "Talks and poster presentations"
-back-to-top-navigation: true
-title-block-banner: true
-css: custom.css
+metadata-files: [_academic.yml]
+page: presentations
+presentations: true
+eyebrow: Research
 ---
 
-## Talks
-**Constrained Fréchet Means of Unknown Submanifolds of Non-Euclidean Spaces**
+```{=html}
+<div class="wrap schedule" id="talks">
+  <section id="upcoming-talks">
+    <h2>Upcoming Talks</h2>
+```
 
-*   **SIAM Conference on Mathematics of Data Science (MDS26)** *(Session Organizer)* — Session: *Geometry, Dynamics, and Inference* (co-organized with [Mauro Maggioni](https://mauromaggioni.duckdns.org/) and [George Kevrekidis](https://scholar.google.com/citations?hl=en&user=rynRUuQAAAAJ&view_op=list_works&sortby=pubdate)) | November 2026
+::: {.upcoming}
+:::
 
-*   **INFORMS Annual Meeting** *(Session Organizer)* — Session: *Optimization in Data Science* (co-organized with [Mateo Díaz](https://mateodd25.github.io/)), San Francisco | November 2026
+```{=html}
+  </section>
+  <section id="past-talks">
+    <h2>Past Talks</h2>
+```
 
-*  **Joint Mathematical Meetings (JMM 2027)**, Chicago, IL | January 2027
+::: {.past}
+:::
 
-**Neural Dynamic Portfolio Control with Provable Learning Guarantees**
+```{=html}
+  </section>
+  <section id="posters">
+    <div class="heading">
+      <h2>Posters</h2>
+      <a class="external" href="files/images/empirical-barycenter-poster.webp">View poster</a>
+    </div>
+    <div class="poster">
+      <a href="files/images/empirical-barycenter-poster.webp"><img src="files/design/media/poster-thumbnail.jpg" alt="Open the full-size Wasserstein barycenters poster"></a>
+      <div>
+        <h3><a href="files/images/empirical-barycenter-poster.webp">Computing Barycenters on Unknown Wasserstein Submanifolds</a></h3>
+        <p>with <a href="https://mauromaggioni.duckdns.org/">Mauro Maggioni</a></p>
+```
 
-*  **INFORMS Conference on Financial Engineering and Fintech** Stevens Institute of Technology, New Jersey | November 2026
+::: {.venues}
+:::
 
-
-**Nonsmooth Riemannian Optimization with Inexact Manifold Primitives via Bundle Methods**
-
-*   **SIAM Conference on Optimization (OP26)**, University of Edinburgh | June 2026
-*   **Modeling and Optimization: Theory and Applications (MOPTA)**, Lehigh University | August 2026
-
-**Convergence Rates for Riemannian Proximal Bundle Methods**
-
-*   **International Conference on Continuous Optimization (ICCOPT)**, USC | July 2025
-*   **Jr. Mathematical Institute of Data Science (MINDS) Seminar**, Johns Hopkins | April 2025
-*   **SIAM Student Seminar**, University of Wisconsin-Madison | April 2025
-*   **Applied Mathematics and Statistics Student Seminar**, Johns Hopkins | March 2025
-
-**Empirical Wasserstein Barycenters: Riemannian Optimization Guarantees**
-
-*   **Applied Mathematics and Statistics Student Seminar**, Johns Hopkins | October 2024
-*   **Applied Mathematics and Statistics Student Seminar**, Johns Hopkins | January 2024
-
-## Posters
-
-**Computing Empirical Barycenters on Unknown Wasserstein Submanifolds** [Poster](/files/images/empirical-barycenter-poster.webp)
-*Presented at the following venues:*
-
-*   **Mathematical Aspects of Data Science Summer School**, EFPL | Sept 2025
-*   **Princeton Machine Learning Theory Summer School** | Aug 2025
-*   **SIAM Conference on Applied Mathematics**, Johns Hopkins | April 2025
-*   **Statistics and Optimal Transport Workshop**, Columbia University | March 2025
-*   **Optimization Workshop**, Universidad de los Andes | Dec 2024
-
-<!--Include academic icons or buttons-->
-{{< include /files/includes/_academic.qmd >}}
+```{=html}
+      </div>
+    </div>
+  </section>
+</div>
+```

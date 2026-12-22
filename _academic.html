@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$pagetitle$$if(home)$$else$ – Ian McPherson$endif$</title>
+<meta name="author" content="$author-meta$">
+<meta name="description" content="$description-meta$">
+<link rel="icon" type="image/svg+xml" sizes="any" href="files/design/art/mark.svg">
+<link rel="stylesheet" href="academic.css">
+</head>
+<body class="$page$">
+<header id="top">
+  <div class="wrap bar">
+    <a class="identity" href="index.html"><img src="files/design/art/mark.svg" alt="">Ian McPherson</a>
+    <nav aria-label="Main">
+      <a href="$if(home)$$else$index.html$endif$#research-pipeline">Research Pipeline</a>
+      <a href="publications.html"$if(publications)$ aria-current="page"$endif$>Publications</a>
+      <a href="presentations.html"$if(presentations)$ aria-current="page"$endif$>Presentations</a>
+      <a href="teaching.html"$if(teaching)$ aria-current="page"$endif$>Teaching</a>
+      <a class="external" href="files/McPhersonCV-Aug12.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="band">
+    <div class="wrap hero">
+      <div>
+        <p class="label">$eyebrow$</p>
+        <h1>$title$</h1>
+$if(home)$
+        <p class="intro">Welcome! I’m currently pursuing a PhD in Applied Mathematics and Statistics under the joint supervision of <span><a href="https://mauromaggioni.duckdns.org/">Mauro Maggioni</a> and <a href="https://mateodd25.github.io/">Mateo Díaz</a>.</span></p>
+$endif$
+$if(teaching)$
+        <a class="award" href="https://engineering.jhu.edu/faculty-staff/excellence-in-teaching-advising-mentoring-awards/">
+          <img src="files/design/art/award.svg" alt="">
+          <span><span class="label">2024 Recipient</span><span class="external">Whiting School of Engineering Teaching Assistant Award</span></span>
+        </a>
+$else$
+        <div class="links">
+$if(presentations)$
+          <a href="#upcoming-talks">Upcoming talks</a>
+          <a href="#past-talks">Past talks</a>
+          <a href="#posters">Posters</a>
+$else$
+$if(home)$
+          <a href="mailto:imcpher1@jh.edu">Email</a>
+$endif$
+          <a class="external" href="https://scholar.google.com/citations?user=IJvlA7sAAAAJ&amp;hl=en">Google Scholar</a>
+          <a class="external" href="https://orcid.org/0009-0004-7176-5622">ORCID</a>
+$if(home)$
+          <a class="external" href="https://www.linkedin.com/in/ianolivermcpherson/">LinkedIn</a>
+$endif$
+$endif$
+        </div>
+$endif$
+      </div>
+$if(home)$
+      <img class="portrait" src="files/design/media/ian-mcpherson.jpg" width="246" height="328" alt="Ian McPherson">
+$else$
+      <img class="art" src="files/design/art/$page$.svg" alt="">
+$endif$
+    </div>
+  </div>
+$body$
+</main>
+<footer>
+  <div class="wrap bar">
+    <div class="identity">
+      <a href="https://github.com/mcphersonianoliver/mcphersonianoliver.github.io" aria-label="Website source on GitHub"><img src="files/design/art/mark.svg" alt=""></a>
+      <a href="https://github.com/mcphersonianoliver">Ian McPherson</a>
+    </div>
+    <a class="back" href="#top">Back to top</a>
+  </div>
+</footer>
+</body>
+</html>
